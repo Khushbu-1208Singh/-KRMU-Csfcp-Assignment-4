@@ -24,7 +24,7 @@ print("4. Division")
 
 choice = input("Enter your choice (1/2/3/4): ")
 
-num1 = float(input("Enter first number: "))
+num1 = float(input("Enter 1st number: "))
 num2 = float(input("Enter second number: "))
 
 if choice == '1':
