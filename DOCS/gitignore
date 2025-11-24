@@ -1,0 +1,8 @@
+# VS Code settings
+.vscode/
+
+# Python cache files
+__pycache__/
+
+# System files (Mac)
+.DS_Store
